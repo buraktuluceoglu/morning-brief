@@ -1,6 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records": "2026-11-30T04:46:00.198723+00:00",
-  "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits": "2026-11-30T04:46:00.198723+00:00",
   "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html": "2026-12-01T04:46:01.066193+00:00",
   "https://blog.cloudflare.com/pq-is-still-safe": "2026-12-01T04:46:01.066193+00:00",
   "https://cirg.org/statements/1": "2026-12-01T04:46:01.066193+00:00",
@@ -527,5 +525,18 @@
   "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html": "2026-12-29T04:46:10.903308+00:00",
   "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html": "2026-12-29T04:46:10.903308+00:00",
   "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html": "2026-12-29T04:46:10.903308+00:00",
-  "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html": "2026-12-29T04:46:10.903308+00:00"
+  "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html": "2026-12-29T04:46:10.903308+00:00",
+  "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html": "2026-12-30T04:46:10.483699+00:00",
+  "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks": "2026-12-30T04:46:10.483699+00:00",
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent": "2026-12-30T04:46:10.483699+00:00",
+  "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html": "2026-12-30T04:46:10.483699+00:00",
+  "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users": "2026-12-30T04:46:10.483699+00:00",
+  "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html": "2026-12-30T04:46:10.483699+00:00",
+  "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html": "2026-12-30T04:46:10.483699+00:00",
+  "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach": "2026-12-30T04:46:10.483699+00:00",
+  "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html": "2026-12-30T04:46:10.483699+00:00",
+  "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html": "2026-12-30T04:46:10.483699+00:00",
+  "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks": "2026-12-30T04:46:10.483699+00:00",
+  "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach": "2026-12-30T04:46:10.483699+00:00",
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html": "2026-12-30T04:46:10.483699+00:00"
 }
